@@ -128,4 +128,4 @@ For questions or feedback, please open an issue on GitHub.
 
 ---
 
-**Made by Amrutha varshini, Rohitha panchumukhi, Dharamveer**
+**Made by Aryan and Abhinav**
